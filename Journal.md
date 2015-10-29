@@ -8,3 +8,6 @@
 # Week 3:
     * The app shall show a hovering marker that will help the user determine location.
     * Write a class that shall create a complete url to use in a request into the databases containing parking information.
+
+# Week 4-6:
+    * Family break.
