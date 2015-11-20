@@ -11,3 +11,13 @@
 
 # Week 4-6:
     * Family break.
+
+# Week 7:
+    * Change of UI --> No more hovering marker. The user now clicks where he/she wants to go.
+
+# Week 8:
+    * Implemented an autocomplete edit text to look for addresses using Google Places API.
+
+# Week 9:
+    * Customized the Info Window to display information and also to have a "button".
+    * Info window appears after user long click on map.
