@@ -27,7 +27,7 @@
     * Wrote HttpRequest classes.
 
 # Week 11:
-    * Now using Umano SlidingUpPanel to display info obtained.
+    * Now using Umano SlidingUpPanel instead of the custom infoWindow to display data obtained.
 
 # Week 12:
     * UI fixes.
