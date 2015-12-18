@@ -21,3 +21,13 @@
 # Week 9:
     * Customized the Info Window to display information and also to have a "button".
     * Info window appears after user long click on map.
+
+# Week 10:
+    * Wrote parsers to fetch XML data from data.sfgov.org
+    * Wrote HttpRequest classes.
+
+# Week 11:
+    * Now using Umano SlidingUpPanel to display info obtained.
+
+# Week 12:
+    * UI fixes.
